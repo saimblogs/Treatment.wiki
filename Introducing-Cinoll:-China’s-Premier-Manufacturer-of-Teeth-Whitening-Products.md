@@ -12,7 +12,7 @@ What sets Cinoll apart is its ability to stay ahead of market trends while ensur
 
 **High-Quality Manufacturing Standards**
 
-Cinoll operates state-of-the-art manufacturing facilities that are fully equipped to produce a wide range of[teeth whitening products](https://www.cinoll.com/all-products/). With strict quality control processes in place, Cinoll ensures that every product they manufacture adheres to the highest standards of safety, effectiveness, and consistency. Their commitment to quality is evident throughout the entire production process—from the sourcing of ingredients to the final product inspection.
+Cinoll operates state-of-the-art manufacturing facilities that are fully equipped to produce a wide range of [teeth whitening products](https://www.cinoll.com/all-products/). With strict quality control processes in place, Cinoll ensures that every product they manufacture adheres to the highest standards of safety, effectiveness, and consistency. Their commitment to quality is evident throughout the entire production process—from the sourcing of ingredients to the final product inspection.
 
 The company’s manufacturing facilities are certified and compliant with international industry standards, making them a trusted supplier for global oral care brands. Cinoll’s focus on quality control, coupled with their commitment to regulatory compliance, ensures that businesses can confidently offer their customers safe and effective whitening products.
 
@@ -26,7 +26,7 @@ The company also offers customizable formulations to meet the unique needs of di
 
 **Whitening Strips and Professional Kits**
 
-For oral care brands and teeth whitening spas looking for a more advanced whitening solution, Cinoll provides[whitening strips](https://www.cinoll.com/teeth-whitening-strips/) and professional whitening kits. These products are designed for easy application and deliver fast, noticeable results. Cinoll’s whitening strips are created with high-quality ingredients that ensure safe and effective teeth whitening, while their professional kits include all the necessary tools for a comprehensive whitening treatment.
+For oral care brands and teeth whitening spas looking for a more advanced whitening solution, Cinoll provides [whitening strips](https://www.cinoll.com/teeth-whitening-strips/) and professional whitening kits. These products are designed for easy application and deliver fast, noticeable results. Cinoll’s whitening strips are created with high-quality ingredients that ensure safe and effective teeth whitening, while their professional kits include all the necessary tools for a comprehensive whitening treatment.
 
 Cinoll's whitening strips are perfect for retail, offering consumers an easy and convenient way to achieve a whiter smile from the comfort of their own homes. The professional kits, on the other hand, cater to the needs of teeth whitening spas and clinics, providing them with high-performance products for in-office treatments. By offering both at-home and professional whitening solutions, Cinoll meets the diverse demands of the oral care market.
 
