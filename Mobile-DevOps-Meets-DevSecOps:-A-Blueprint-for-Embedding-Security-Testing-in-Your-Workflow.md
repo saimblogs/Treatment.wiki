@@ -179,9 +179,9 @@ However, transitioning to DevSecOps comes with its fair share of challenges. Put
  *** Evaluating, purchasing, and implementing multiple software tools**
  *** Consolidating data about threats and remediation from multiple tools across the pipeline.**
 
-That is where[ Appknox](https://www.appknox.com/) can help.
+That is where [ Appknox](https://www.appknox.com/) can help.
 
-Instead of relying on multiple-point solutions to build your DevSecOps toolchain, you can consolidate your[ tech stack](https://www.appknox.com/resources/guides/the-best-tech-stack-for-building-safe-apps) with one comprehensive security testing solution.
+Instead of relying on multiple-point solutions to build your DevSecOps toolchain, you can consolidate your [ tech stack](https://www.appknox.com/resources/guides/the-best-tech-stack-for-building-safe-apps) with one comprehensive security testing solution.
 
 With Appknox at your disposal, you can:
 
